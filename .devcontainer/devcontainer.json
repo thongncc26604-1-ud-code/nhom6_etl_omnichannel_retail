@@ -1,0 +1,19 @@
+{
+  "name": "ETL bán lẻ đa kênh",
+  "image": "mcr.microsoft.com/devcontainers/base:bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  // Máy nhỏ nhất (2 nhân, 8 GB) là đủ và tốn ít hạn mức nhất
+  "hostRequirements": { "cpus": 2, "memory": "8gb" },
+  "postCreateCommand": "bash .devcontainer/tao-env.sh",
+  // Chạy lại mỗi lần bật codespace, dữ liệu trong các volume vẫn còn
+  "postStartCommand": "bash .devcontainer/bat.sh",
+  "forwardPorts": [8000, 3000, 8080],
+  "portsAttributes": {
+    "8000": { "label": "Trang ETL", "onAutoForward": "notify" },
+    "3000": { "label": "Metabase", "onAutoForward": "silent" },
+    "8080": { "label": "Adminer", "onAutoForward": "silent" }
+  },
+  "otherPortsAttributes": { "onAutoForward": "ignore" }
+}
