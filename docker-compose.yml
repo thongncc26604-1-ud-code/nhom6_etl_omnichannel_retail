@@ -1,0 +1,113 @@
+name: omnichannel-etl
+
+x-etl: &etl
+  build: .
+  image: omnichannel-etl
+  environment:
+    MYSQL_HOST: mysql
+    MYSQL_PORT: 3306
+    DASHBOARD_PORT: ${METABASE_PORT:-3000}
+    ADMINER_PORT: ${ADMINER_PORT:-8080}
+    MYSQL_DATABASE: ${MYSQL_DATABASE}
+    MYSQL_USER: ${MYSQL_USER}
+    MYSQL_PASSWORD: ${MYSQL_PASSWORD:?Hay chay - cp .env.example .env}
+    METABASE_URL: http://metabase:3000
+    METABASE_EMAIL: ${METABASE_EMAIL:-admin@example.com}
+    METABASE_PASSWORD: ${METABASE_PASSWORD:?Thieu METABASE_PASSWORD trong .env - xem .env.example}
+  volumes:
+    - ./data:/app/data:ro
+    - ./inbox:/app/inbox:ro
+
+services:
+  mysql:
+    image: mysql:latest
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_0900_ai_ci --default-time-zone=+07:00
+    environment:
+      MYSQL_DATABASE: ${MYSQL_DATABASE}
+      MYSQL_USER: ${MYSQL_USER}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+    ports:
+      - "${BIND_ADDR:-127.0.0.1}:${MYSQL_PORT:-3306}:3306"
+    volumes:
+      - mysql_latest_data:/var/lib/mysql
+    healthcheck:
+      # Dùng TCP: lúc khởi tạo lần đầu, MySQL tạm chỉ mở socket nên chưa tính là sẵn sàng
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -u$$MYSQL_USER -p$$MYSQL_PASSWORD --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+    restart: unless-stopped
+
+  # Tạo bảng, view và nạp danh mục sản phẩm rồi thoát. Đơn hàng vào qua inbox/ hoặc lệnh run
+  etl:
+    <<: *etl
+    command: init
+    depends_on:
+      mysql: { condition: service_healthy }
+
+  # Chạy nền, có file mới trong inbox/ thì tự nạp
+  watcher:
+    <<: *etl
+    command: watch
+    depends_on:
+      etl: { condition: service_completed_successfully }
+    restart: unless-stopped
+
+  # API giả lập sinh đơn liên tục, chỉ gọi được từ các service trong compose
+  mock-api:
+    <<: *etl
+    command: mock-api
+    restart: unless-stopped
+
+  # Giao diện web: tải file, kết nối API, xem từng bước ETL
+  web:
+    <<: *etl
+    command: web
+    ports:
+      - "${BIND_ADDR:-127.0.0.1}:${WEB_PORT:-8000}:8000"
+    depends_on:
+      etl: { condition: service_completed_successfully }
+    restart: unless-stopped
+
+  metabase:
+    image: metabase/metabase:v0.66.3
+    environment:
+      MB_DB_FILE: /metabase-data/metabase.db
+      MB_LOAD_SAMPLE_CONTENT: "false"
+      MB_ANON_TRACKING_ENABLED: "false"
+      MB_CHECK_FOR_UPDATES: "false"
+      JAVA_TIMEZONE: Asia/Ho_Chi_Minh
+    ports:
+      - "${BIND_ADDR:-127.0.0.1}:${METABASE_PORT:-3000}:3000"
+    volumes:
+      - metabase_data:/metabase-data
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fs http://localhost:3000/api/health || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 60
+    restart: unless-stopped
+
+  # Tạo tài khoản, kết nối MySQL và dashboard trong Metabase rồi thoát (đã có thì bỏ qua)
+  metabase-setup:
+    <<: *etl
+    command: dashboard
+    depends_on:
+      etl: { condition: service_completed_successfully }
+      metabase: { condition: service_healthy }
+
+  # Giao diện web xem bảng và chạy SQL
+  adminer:
+    image: adminer:5
+    environment:
+      ADMINER_DEFAULT_SERVER: mysql
+    ports:
+      - "${BIND_ADDR:-127.0.0.1}:${ADMINER_PORT:-8080}:8080"
+    depends_on:
+      mysql: { condition: service_healthy }
+    restart: unless-stopped
+
+volumes:
+  metabase_data:
+  mysql_latest_data:

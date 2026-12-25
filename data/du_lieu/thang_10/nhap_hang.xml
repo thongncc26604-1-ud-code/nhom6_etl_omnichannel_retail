@@ -1,0 +1,2131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<DSHDon>
+  <HDon>
+    <DLHDon>
+      <TTChung>
+        <SHDon>0000016</SHDon>
+        <NLap>2026-10-06</NLap>
+      </TTChung>
+      <NDHDon>
+        <NBan>
+          <Ten>Xuong may Demo A</Ten>
+          <MST>0000000001</MST>
+        </NBan>
+        <DSHHDVu>
+          <HHDVu>
+            <MHHDVu>WTT-001</MHHDVu>
+            <THHDVu>Áo thun nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>79000</DGia>
+            <ThTien>79000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WTT-002</MHHDVu>
+            <THHDVu>Áo thun nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>101</SLuong>
+            <DGia>91000</DGia>
+            <ThTien>9191000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WTT-003</MHHDVu>
+            <THHDVu>Áo thun nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>103000</DGia>
+            <ThTien>515000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WTT-004</MHHDVu>
+            <THHDVu>Áo thun nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>47</SLuong>
+            <DGia>150000</DGia>
+            <ThTien>7050000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WDR-001</MHHDVu>
+            <THHDVu>Đầm nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>10</SLuong>
+            <DGia>74000</DGia>
+            <ThTien>740000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WDR-002</MHHDVu>
+            <THHDVu>Đầm nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>45</SLuong>
+            <DGia>157000</DGia>
+            <ThTien>7065000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WDR-003</MHHDVu>
+            <THHDVu>Đầm nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>66</SLuong>
+            <DGia>238000</DGia>
+            <ThTien>15708000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WDR-004</MHHDVu>
+            <THHDVu>Đầm nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>9</SLuong>
+            <DGia>457000</DGia>
+            <ThTien>4113000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WJE-001</MHHDVu>
+            <THHDVu>Quần jean nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>166000</DGia>
+            <ThTien>830000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WJE-002</MHHDVu>
+            <THHDVu>Quần jean nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>11</SLuong>
+            <DGia>250000</DGia>
+            <ThTien>2750000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WJE-003</MHHDVu>
+            <THHDVu>Quần jean nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>6</SLuong>
+            <DGia>404000</DGia>
+            <ThTien>2424000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WJE-004</MHHDVu>
+            <THHDVu>Quần jean nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>11</SLuong>
+            <DGia>629000</DGia>
+            <ThTien>6919000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSK-001</MHHDVu>
+            <THHDVu>Chân váy mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>62000</DGia>
+            <ThTien>62000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSK-002</MHHDVu>
+            <THHDVu>Chân váy mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>56</SLuong>
+            <DGia>97000</DGia>
+            <ThTien>5432000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSK-003</MHHDVu>
+            <THHDVu>Chân váy mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>11</SLuong>
+            <DGia>140000</DGia>
+            <ThTien>1540000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSK-004</MHHDVu>
+            <THHDVu>Chân váy mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>183000</DGia>
+            <ThTien>183000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WHO-001</MHHDVu>
+            <THHDVu>Áo hoodie nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>11</SLuong>
+            <DGia>84000</DGia>
+            <ThTien>924000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WHO-002</MHHDVu>
+            <THHDVu>Áo hoodie nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>119000</DGia>
+            <ThTien>119000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WHO-003</MHHDVu>
+            <THHDVu>Áo hoodie nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>13</SLuong>
+            <DGia>148000</DGia>
+            <ThTien>1924000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WHO-004</MHHDVu>
+            <THHDVu>Áo hoodie nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>2</SLuong>
+            <DGia>207000</DGia>
+            <ThTien>414000</ThTien>
+          </HHDVu>
+        </DSHHDVu>
+      </NDHDon>
+    </DLHDon>
+  </HDon>
+  <HDon>
+    <DLHDon>
+      <TTChung>
+        <SHDon>0000017</SHDon>
+        <NLap>2026-10-06</NLap>
+      </TTChung>
+      <NDHDon>
+        <NBan>
+          <Ten>Xuong may Demo B</Ten>
+          <MST>0000000002</MST>
+        </NBan>
+        <DSHHDVu>
+          <HHDVu>
+            <MHHDVu>WSW-001</MHHDVu>
+            <THHDVu>Áo len nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>96000</DGia>
+            <ThTien>96000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSW-002</MHHDVu>
+            <THHDVu>Áo len nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>3</SLuong>
+            <DGia>160000</DGia>
+            <ThTien>480000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSW-003</MHHDVu>
+            <THHDVu>Áo len nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>201000</DGia>
+            <ThTien>1005000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSW-004</MHHDVu>
+            <THHDVu>Áo len nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>10</SLuong>
+            <DGia>318000</DGia>
+            <ThTien>3180000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSH-001</MHHDVu>
+            <THHDVu>Quần short nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>9</SLuong>
+            <DGia>69000</DGia>
+            <ThTien>621000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSH-002</MHHDVu>
+            <THHDVu>Quần short nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>6</SLuong>
+            <DGia>86000</DGia>
+            <ThTien>516000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSH-003</MHHDVu>
+            <THHDVu>Quần short nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>6</SLuong>
+            <DGia>149000</DGia>
+            <ThTien>894000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSH-004</MHHDVu>
+            <THHDVu>Quần short nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>206000</DGia>
+            <ThTien>206000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WPA-001</MHHDVu>
+            <THHDVu>Quần dài nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>6</SLuong>
+            <DGia>102000</DGia>
+            <ThTien>612000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WPA-002</MHHDVu>
+            <THHDVu>Quần dài nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>16</SLuong>
+            <DGia>131000</DGia>
+            <ThTien>2096000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WPA-003</MHHDVu>
+            <THHDVu>Quần dài nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>168000</DGia>
+            <ThTien>840000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WPA-004</MHHDVu>
+            <THHDVu>Quần dài nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>261000</DGia>
+            <ThTien>261000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MTT-001</MHHDVu>
+            <THHDVu>Áo thun nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>47</SLuong>
+            <DGia>77000</DGia>
+            <ThTien>3619000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MTT-002</MHHDVu>
+            <THHDVu>Áo thun nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>102000</DGia>
+            <ThTien>510000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MTT-003</MHHDVu>
+            <THHDVu>Áo thun nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>2</SLuong>
+            <DGia>106000</DGia>
+            <ThTien>212000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MTT-004</MHHDVu>
+            <THHDVu>Áo thun nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>132000</DGia>
+            <ThTien>132000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MJE-001</MHHDVu>
+            <THHDVu>Quần jean nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>14</SLuong>
+            <DGia>169000</DGia>
+            <ThTien>2366000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MJE-002</MHHDVu>
+            <THHDVu>Quần jean nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>10</SLuong>
+            <DGia>270000</DGia>
+            <ThTien>2700000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MJE-003</MHHDVu>
+            <THHDVu>Quần jean nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>347000</DGia>
+            <ThTien>347000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MJE-004</MHHDVu>
+            <THHDVu>Quần jean nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>10</SLuong>
+            <DGia>672000</DGia>
+            <ThTien>6720000</ThTien>
+          </HHDVu>
+        </DSHHDVu>
+      </NDHDon>
+    </DLHDon>
+  </HDon>
+  <HDon>
+    <DLHDon>
+      <TTChung>
+        <SHDon>0000018</SHDon>
+        <NLap>2026-10-06</NLap>
+      </TTChung>
+      <NDHDon>
+        <NBan>
+          <Ten>Xuong may Demo C</Ten>
+          <MST>0000000003</MST>
+        </NBan>
+        <DSHHDVu>
+          <HHDVu>
+            <MHHDVu>MPA-001</MHHDVu>
+            <THHDVu>Quần dài nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>92</SLuong>
+            <DGia>106000</DGia>
+            <ThTien>9752000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPA-002</MHHDVu>
+            <THHDVu>Quần dài nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>9</SLuong>
+            <DGia>163000</DGia>
+            <ThTien>1467000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPA-003</MHHDVu>
+            <THHDVu>Quần dài nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>176000</DGia>
+            <ThTien>880000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPA-004</MHHDVu>
+            <THHDVu>Quần dài nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>7</SLuong>
+            <DGia>286000</DGia>
+            <ThTien>2002000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSH-001</MHHDVu>
+            <THHDVu>Quần short nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>101000</DGia>
+            <ThTien>101000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSH-002</MHHDVu>
+            <THHDVu>Quần short nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>7</SLuong>
+            <DGia>152000</DGia>
+            <ThTien>1064000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSH-003</MHHDVu>
+            <THHDVu>Quần short nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>186000</DGia>
+            <ThTien>930000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSH-004</MHHDVu>
+            <THHDVu>Quần short nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>2</SLuong>
+            <DGia>224000</DGia>
+            <ThTien>448000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MHO-001</MHHDVu>
+            <THHDVu>Áo hoodie nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>31</SLuong>
+            <DGia>131000</DGia>
+            <ThTien>4061000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MHO-002</MHHDVu>
+            <THHDVu>Áo hoodie nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>4</SLuong>
+            <DGia>194000</DGia>
+            <ThTien>776000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MHO-003</MHHDVu>
+            <THHDVu>Áo hoodie nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>28</SLuong>
+            <DGia>216000</DGia>
+            <ThTien>6048000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MHO-004</MHHDVu>
+            <THHDVu>Áo hoodie nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>6</SLuong>
+            <DGia>256000</DGia>
+            <ThTien>1536000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSW-001</MHHDVu>
+            <THHDVu>Áo len nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>64</SLuong>
+            <DGia>115000</DGia>
+            <ThTien>7360000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSW-002</MHHDVu>
+            <THHDVu>Áo len nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>9</SLuong>
+            <DGia>189000</DGia>
+            <ThTien>1701000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSW-003</MHHDVu>
+            <THHDVu>Áo len nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>252000</DGia>
+            <ThTien>252000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSW-004</MHHDVu>
+            <THHDVu>Áo len nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>3</SLuong>
+            <DGia>378000</DGia>
+            <ThTien>1134000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPO-001</MHHDVu>
+            <THHDVu>Áo polo nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>20</SLuong>
+            <DGia>91000</DGia>
+            <ThTien>1820000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPO-002</MHHDVu>
+            <THHDVu>Áo polo nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>37</SLuong>
+            <DGia>148000</DGia>
+            <ThTien>5476000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPO-003</MHHDVu>
+            <THHDVu>Áo polo nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>4</SLuong>
+            <DGia>216000</DGia>
+            <ThTien>864000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPO-004</MHHDVu>
+            <THHDVu>Áo polo nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>13</SLuong>
+            <DGia>252000</DGia>
+            <ThTien>3276000</ThTien>
+          </HHDVu>
+        </DSHHDVu>
+      </NDHDon>
+    </DLHDon>
+  </HDon>
+  <HDon>
+    <DLHDon>
+      <TTChung>
+        <SHDon>0000019</SHDon>
+        <NLap>2026-10-13</NLap>
+      </TTChung>
+      <NDHDon>
+        <NBan>
+          <Ten>Xuong may Demo A</Ten>
+          <MST>0000000001</MST>
+        </NBan>
+        <DSHHDVu>
+          <HHDVu>
+            <MHHDVu>WTT-001</MHHDVu>
+            <THHDVu>Áo thun nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>4</SLuong>
+            <DGia>81000</DGia>
+            <ThTien>324000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WTT-002</MHHDVu>
+            <THHDVu>Áo thun nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>39</SLuong>
+            <DGia>91000</DGia>
+            <ThTien>3549000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WTT-003</MHHDVu>
+            <THHDVu>Áo thun nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>13</SLuong>
+            <DGia>103000</DGia>
+            <ThTien>1339000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WTT-004</MHHDVu>
+            <THHDVu>Áo thun nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>29</SLuong>
+            <DGia>147000</DGia>
+            <ThTien>4263000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WDR-001</MHHDVu>
+            <THHDVu>Đầm nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>3</SLuong>
+            <DGia>75000</DGia>
+            <ThTien>225000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WDR-002</MHHDVu>
+            <THHDVu>Đầm nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>46</SLuong>
+            <DGia>159000</DGia>
+            <ThTien>7314000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WDR-003</MHHDVu>
+            <THHDVu>Đầm nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>68</SLuong>
+            <DGia>245000</DGia>
+            <ThTien>16660000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WDR-004</MHHDVu>
+            <THHDVu>Đầm nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>464000</DGia>
+            <ThTien>464000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WJE-001</MHHDVu>
+            <THHDVu>Quần jean nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>8</SLuong>
+            <DGia>164000</DGia>
+            <ThTien>1312000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WJE-002</MHHDVu>
+            <THHDVu>Quần jean nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>4</SLuong>
+            <DGia>246000</DGia>
+            <ThTien>984000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WJE-003</MHHDVu>
+            <THHDVu>Quần jean nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>18</SLuong>
+            <DGia>401000</DGia>
+            <ThTien>7218000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WJE-004</MHHDVu>
+            <THHDVu>Quần jean nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>631000</DGia>
+            <ThTien>631000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSK-001</MHHDVu>
+            <THHDVu>Chân váy mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>61000</DGia>
+            <ThTien>61000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSK-002</MHHDVu>
+            <THHDVu>Chân váy mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>56</SLuong>
+            <DGia>96000</DGia>
+            <ThTien>5376000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSK-003</MHHDVu>
+            <THHDVu>Chân váy mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>8</SLuong>
+            <DGia>141000</DGia>
+            <ThTien>1128000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSK-004</MHHDVu>
+            <THHDVu>Chân váy mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>179000</DGia>
+            <ThTien>895000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WHO-001</MHHDVu>
+            <THHDVu>Áo hoodie nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>6</SLuong>
+            <DGia>85000</DGia>
+            <ThTien>510000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WHO-002</MHHDVu>
+            <THHDVu>Áo hoodie nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>119000</DGia>
+            <ThTien>119000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WHO-003</MHHDVu>
+            <THHDVu>Áo hoodie nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>11</SLuong>
+            <DGia>150000</DGia>
+            <ThTien>1650000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WHO-004</MHHDVu>
+            <THHDVu>Áo hoodie nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>206000</DGia>
+            <ThTien>1030000</ThTien>
+          </HHDVu>
+        </DSHHDVu>
+      </NDHDon>
+    </DLHDon>
+  </HDon>
+  <HDon>
+    <DLHDon>
+      <TTChung>
+        <SHDon>0000020</SHDon>
+        <NLap>2026-10-13</NLap>
+      </TTChung>
+      <NDHDon>
+        <NBan>
+          <Ten>Xuong may Demo B</Ten>
+          <MST>0000000002</MST>
+        </NBan>
+        <DSHHDVu>
+          <HHDVu>
+            <MHHDVu>WSW-001</MHHDVu>
+            <THHDVu>Áo len nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>99000</DGia>
+            <ThTien>495000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSW-001</MHHDVu>
+            <THHDVu>Áo len nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>99000</DGia>
+            <ThTien>495000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSW-002</MHHDVu>
+            <THHDVu>Áo len nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>154000</DGia>
+            <ThTien>154000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSW-003</MHHDVu>
+            <THHDVu>Áo len nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>199000</DGia>
+            <ThTien>199000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSW-004</MHHDVu>
+            <THHDVu>Áo len nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>317000</DGia>
+            <ThTien>317000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSH-001</MHHDVu>
+            <THHDVu>Quần short nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>68000</DGia>
+            <ThTien>340000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSH-002</MHHDVu>
+            <THHDVu>Quần short nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>3</SLuong>
+            <DGia>86000</DGia>
+            <ThTien>258000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSH-003</MHHDVu>
+            <THHDVu>Quần short nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>3</SLuong>
+            <DGia>148000</DGia>
+            <ThTien>444000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSH-004</MHHDVu>
+            <THHDVu>Quần short nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>205000</DGia>
+            <ThTien>205000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WPA-001</MHHDVu>
+            <THHDVu>Quần dài nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>3</SLuong>
+            <DGia>100000</DGia>
+            <ThTien>300000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WPA-002</MHHDVu>
+            <THHDVu>Quần dài nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>6</SLuong>
+            <DGia>129000</DGia>
+            <ThTien>774000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WPA-003</MHHDVu>
+            <THHDVu>Quần dài nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>168000</DGia>
+            <ThTien>168000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WPA-004</MHHDVu>
+            <THHDVu>Quần dài nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>4</SLuong>
+            <DGia>263000</DGia>
+            <ThTien>1052000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MTT-001</MHHDVu>
+            <THHDVu>Áo thun nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>25</SLuong>
+            <DGia>76000</DGia>
+            <ThTien>1900000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MTT-002</MHHDVu>
+            <THHDVu>Áo thun nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>105000</DGia>
+            <ThTien>105000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MTT-003</MHHDVu>
+            <THHDVu>Áo thun nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>3</SLuong>
+            <DGia>107000</DGia>
+            <ThTien>321000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MTT-004</MHHDVu>
+            <THHDVu>Áo thun nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>2</SLuong>
+            <DGia>132000</DGia>
+            <ThTien>264000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MJE-001</MHHDVu>
+            <THHDVu>Quần jean nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>171000</DGia>
+            <ThTien>171000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MJE-002</MHHDVu>
+            <THHDVu>Quần jean nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>13</SLuong>
+            <DGia>268000</DGia>
+            <ThTien>3484000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MJE-003</MHHDVu>
+            <THHDVu>Quần jean nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>351000</DGia>
+            <ThTien>1755000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MJE-004</MHHDVu>
+            <THHDVu>Quần jean nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>4</SLuong>
+            <DGia>664000</DGia>
+            <ThTien>2656000</ThTien>
+          </HHDVu>
+        </DSHHDVu>
+      </NDHDon>
+    </DLHDon>
+  </HDon>
+  <HDon>
+    <DLHDon>
+      <TTChung>
+        <SHDon>0000021</SHDon>
+        <NLap>2026-10-13</NLap>
+      </TTChung>
+      <NDHDon>
+        <NBan>
+          <Ten>Xuong may Demo C</Ten>
+          <MST>0000000003</MST>
+        </NBan>
+        <DSHHDVu>
+          <HHDVu>
+            <MHHDVu>MPA-001</MHHDVu>
+            <THHDVu>Quần dài nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>92</SLuong>
+            <DGia>106000</DGia>
+            <ThTien>9752000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPA-002</MHHDVu>
+            <THHDVu>Quần dài nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>18</SLuong>
+            <DGia>157000</DGia>
+            <ThTien>2826000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPA-003</MHHDVu>
+            <THHDVu>Quần dài nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>178000</DGia>
+            <ThTien>178000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPA-004</MHHDVu>
+            <THHDVu>Quần dài nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>20</SLuong>
+            <DGia>282000</DGia>
+            <ThTien>5640000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSH-001</MHHDVu>
+            <THHDVu>Quần short nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>4</SLuong>
+            <DGia>103000</DGia>
+            <ThTien>412000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSH-002</MHHDVu>
+            <THHDVu>Quần short nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>2</SLuong>
+            <DGia>154000</DGia>
+            <ThTien>308000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSH-003</MHHDVu>
+            <THHDVu>Quần short nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>3</SLuong>
+            <DGia>188000</DGia>
+            <ThTien>564000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSH-004</MHHDVu>
+            <THHDVu>Quần short nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>223000</DGia>
+            <ThTien>223000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MHO-001</MHHDVu>
+            <THHDVu>Áo hoodie nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>19</SLuong>
+            <DGia>129000</DGia>
+            <ThTien>2451000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MHO-002</MHHDVu>
+            <THHDVu>Áo hoodie nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>8</SLuong>
+            <DGia>194000</DGia>
+            <ThTien>1552000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MHO-003</MHHDVu>
+            <THHDVu>Áo hoodie nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>35</SLuong>
+            <DGia>216000</DGia>
+            <ThTien>7560000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MHO-004</MHHDVu>
+            <THHDVu>Áo hoodie nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>7</SLuong>
+            <DGia>258000</DGia>
+            <ThTien>1806000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSW-001</MHHDVu>
+            <THHDVu>Áo len nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>31</SLuong>
+            <DGia>115000</DGia>
+            <ThTien>3565000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSW-002</MHHDVu>
+            <THHDVu>Áo len nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>183000</DGia>
+            <ThTien>183000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSW-003</MHHDVu>
+            <THHDVu>Áo len nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>2</SLuong>
+            <DGia>256000</DGia>
+            <ThTien>512000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSW-004</MHHDVu>
+            <THHDVu>Áo len nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>2</SLuong>
+            <DGia>370000</DGia>
+            <ThTien>740000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPO-001</MHHDVu>
+            <THHDVu>Áo polo nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>26</SLuong>
+            <DGia>91000</DGia>
+            <ThTien>2366000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPO-002</MHHDVu>
+            <THHDVu>Áo polo nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>34</SLuong>
+            <DGia>149000</DGia>
+            <ThTien>5066000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPO-003</MHHDVu>
+            <THHDVu>Áo polo nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>212000</DGia>
+            <ThTien>1060000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPO-004</MHHDVu>
+            <THHDVu>Áo polo nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>2</SLuong>
+            <DGia>251000</DGia>
+            <ThTien>502000</ThTien>
+          </HHDVu>
+        </DSHHDVu>
+      </NDHDon>
+    </DLHDon>
+  </HDon>
+  <HDon>
+    <DLHDon>
+      <TTChung>
+        <SHDon>0000022</SHDon>
+        <NLap>2026-10-20</NLap>
+      </TTChung>
+      <NDHDon>
+        <NBan>
+          <Ten>Xuong may Demo A</Ten>
+          <MST>0000000001</MST>
+        </NBan>
+        <DSHHDVu>
+          <HHDVu>
+            <MHHDVu>WTT-001</MHHDVu>
+            <THHDVu>Áo thun nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>82000</DGia>
+            <ThTien>410000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WTT-002</MHHDVu>
+            <THHDVu>Áo thun nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>60</SLuong>
+            <DGia>92000</DGia>
+            <ThTien>5520000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WTT-003</MHHDVu>
+            <THHDVu>Áo thun nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>103000</DGia>
+            <ThTien>515000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WTT-004</MHHDVu>
+            <THHDVu>Áo thun nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>39</SLuong>
+            <DGia>150000</DGia>
+            <ThTien>5850000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WDR-001</MHHDVu>
+            <THHDVu>Đầm nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>73000</DGia>
+            <ThTien>365000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WDR-002</MHHDVu>
+            <THHDVu>Đầm nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>36</SLuong>
+            <DGia>162000</DGia>
+            <ThTien>5832000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WDR-003</MHHDVu>
+            <THHDVu>Đầm nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>53</SLuong>
+            <DGia>239000</DGia>
+            <ThTien>12667000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WDR-004</MHHDVu>
+            <THHDVu>Đầm nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>460000</DGia>
+            <ThTien>460000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WJE-001</MHHDVu>
+            <THHDVu>Quần jean nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>3</SLuong>
+            <DGia>165000</DGia>
+            <ThTien>495000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WJE-002</MHHDVu>
+            <THHDVu>Quần jean nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>10</SLuong>
+            <DGia>243000</DGia>
+            <ThTien>2430000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WJE-003</MHHDVu>
+            <THHDVu>Quần jean nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>14</SLuong>
+            <DGia>413000</DGia>
+            <ThTien>5782000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WJE-004</MHHDVu>
+            <THHDVu>Quần jean nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>7</SLuong>
+            <DGia>638000</DGia>
+            <ThTien>4466000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSK-001</MHHDVu>
+            <THHDVu>Chân váy mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>62000</DGia>
+            <ThTien>62000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSK-002</MHHDVu>
+            <THHDVu>Chân váy mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>54</SLuong>
+            <DGia>97000</DGia>
+            <ThTien>5238000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSK-003</MHHDVu>
+            <THHDVu>Chân váy mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>141000</DGia>
+            <ThTien>141000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSK-004</MHHDVu>
+            <THHDVu>Chân váy mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>10</SLuong>
+            <DGia>179000</DGia>
+            <ThTien>1790000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WHO-001</MHHDVu>
+            <THHDVu>Áo hoodie nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>6</SLuong>
+            <DGia>84000</DGia>
+            <ThTien>504000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WHO-002</MHHDVu>
+            <THHDVu>Áo hoodie nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>10</SLuong>
+            <DGia>116000</DGia>
+            <ThTien>1160000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WHO-003</MHHDVu>
+            <THHDVu>Áo hoodie nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>4</SLuong>
+            <DGia>149000</DGia>
+            <ThTien>596000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WHO-004</MHHDVu>
+            <THHDVu>Áo hoodie nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>7</SLuong>
+            <DGia>204000</DGia>
+            <ThTien>1428000</ThTien>
+          </HHDVu>
+        </DSHHDVu>
+      </NDHDon>
+    </DLHDon>
+  </HDon>
+  <HDon>
+    <DLHDon>
+      <TTChung>
+        <SHDon>0000023</SHDon>
+        <NLap>2026-10-20</NLap>
+      </TTChung>
+      <NDHDon>
+        <NBan>
+          <Ten>Xuong may Demo B</Ten>
+          <MST>0000000002</MST>
+        </NBan>
+        <DSHHDVu>
+          <HHDVu>
+            <MHHDVu>WSW-001</MHHDVu>
+            <THHDVu>Áo len nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>2</SLuong>
+            <DGia>98000</DGia>
+            <ThTien>196000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSW-002</MHHDVu>
+            <THHDVu>Áo len nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>155000</DGia>
+            <ThTien>155000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSW-003</MHHDVu>
+            <THHDVu>Áo len nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>200000</DGia>
+            <ThTien>1000000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSW-004</MHHDVu>
+            <THHDVu>Áo len nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>2</SLuong>
+            <DGia>321000</DGia>
+            <ThTien>642000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSH-001</MHHDVu>
+            <THHDVu>Quần short nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>6</SLuong>
+            <DGia>69000</DGia>
+            <ThTien>414000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSH-002</MHHDVu>
+            <THHDVu>Quần short nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>3</SLuong>
+            <DGia>87000</DGia>
+            <ThTien>261000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSH-003</MHHDVu>
+            <THHDVu>Quần short nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>8</SLuong>
+            <DGia>144000</DGia>
+            <ThTien>1152000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSH-004</MHHDVu>
+            <THHDVu>Quần short nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>11</SLuong>
+            <DGia>203000</DGia>
+            <ThTien>2233000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WPA-001</MHHDVu>
+            <THHDVu>Quần dài nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>11</SLuong>
+            <DGia>102000</DGia>
+            <ThTien>1122000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WPA-002</MHHDVu>
+            <THHDVu>Quần dài nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>128000</DGia>
+            <ThTien>640000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WPA-003</MHHDVu>
+            <THHDVu>Quần dài nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>4</SLuong>
+            <DGia>167000</DGia>
+            <ThTien>668000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WPA-004</MHHDVu>
+            <THHDVu>Quần dài nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>9</SLuong>
+            <DGia>262000</DGia>
+            <ThTien>2358000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MTT-001</MHHDVu>
+            <THHDVu>Áo thun nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>42</SLuong>
+            <DGia>77000</DGia>
+            <ThTien>3234000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MTT-002</MHHDVu>
+            <THHDVu>Áo thun nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>103000</DGia>
+            <ThTien>103000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MTT-003</MHHDVu>
+            <THHDVu>Áo thun nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>7</SLuong>
+            <DGia>108000</DGia>
+            <ThTien>756000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MTT-004</MHHDVu>
+            <THHDVu>Áo thun nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>10</SLuong>
+            <DGia>130000</DGia>
+            <ThTien>1300000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MJE-001</MHHDVu>
+            <THHDVu>Quần jean nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>8</SLuong>
+            <DGia>170000</DGia>
+            <ThTien>1360000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MJE-002</MHHDVu>
+            <THHDVu>Quần jean nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>12</SLuong>
+            <DGia>275000</DGia>
+            <ThTien>3300000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MJE-003</MHHDVu>
+            <THHDVu>Quần jean nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>346000</DGia>
+            <ThTien>346000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MJE-004</MHHDVu>
+            <THHDVu>Quần jean nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>9</SLuong>
+            <DGia>685000</DGia>
+            <ThTien>6165000</ThTien>
+          </HHDVu>
+        </DSHHDVu>
+      </NDHDon>
+    </DLHDon>
+  </HDon>
+  <HDon>
+    <DLHDon>
+      <TTChung>
+        <SHDon>0000024</SHDon>
+        <NLap>2026-10-20</NLap>
+      </TTChung>
+      <NDHDon>
+        <NBan>
+          <Ten>Xuong may Demo C</Ten>
+          <MST>0000000003</MST>
+        </NBan>
+        <DSHHDVu>
+          <HHDVu>
+            <MHHDVu>MPA-001</MHHDVu>
+            <THHDVu>Quần dài nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>88</SLuong>
+            <DGia>108000</DGia>
+            <ThTien>9504000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPA-002</MHHDVu>
+            <THHDVu>Quần dài nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>8</SLuong>
+            <DGia>160000</DGia>
+            <ThTien>1280000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPA-003</MHHDVu>
+            <THHDVu>Quần dài nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>181000</DGia>
+            <ThTien>181000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPA-004</MHHDVu>
+            <THHDVu>Quần dài nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>2</SLuong>
+            <DGia>292000</DGia>
+            <ThTien>584000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSH-001</MHHDVu>
+            <THHDVu>Quần short nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>2</SLuong>
+            <DGia>102000</DGia>
+            <ThTien>204000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSH-002</MHHDVu>
+            <THHDVu>Quần short nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>9</SLuong>
+            <DGia>156000</DGia>
+            <ThTien>1404000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSH-003</MHHDVu>
+            <THHDVu>Quần short nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>4</SLuong>
+            <DGia>190000</DGia>
+            <ThTien>760000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSH-004</MHHDVu>
+            <THHDVu>Quần short nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>4</SLuong>
+            <DGia>228000</DGia>
+            <ThTien>912000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MHO-001</MHHDVu>
+            <THHDVu>Áo hoodie nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>22</SLuong>
+            <DGia>128000</DGia>
+            <ThTien>2816000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MHO-002</MHHDVu>
+            <THHDVu>Áo hoodie nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>195000</DGia>
+            <ThTien>195000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MHO-003</MHHDVu>
+            <THHDVu>Áo hoodie nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>22</SLuong>
+            <DGia>212000</DGia>
+            <ThTien>4664000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MHO-004</MHHDVu>
+            <THHDVu>Áo hoodie nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>13</SLuong>
+            <DGia>253000</DGia>
+            <ThTien>3289000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSW-001</MHHDVu>
+            <THHDVu>Áo len nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>57</SLuong>
+            <DGia>114000</DGia>
+            <ThTien>6498000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSW-002</MHHDVu>
+            <THHDVu>Áo len nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>189000</DGia>
+            <ThTien>189000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSW-003</MHHDVu>
+            <THHDVu>Áo len nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>15</SLuong>
+            <DGia>261000</DGia>
+            <ThTien>3915000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSW-004</MHHDVu>
+            <THHDVu>Áo len nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>16</SLuong>
+            <DGia>375000</DGia>
+            <ThTien>6000000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPO-001</MHHDVu>
+            <THHDVu>Áo polo nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>26</SLuong>
+            <DGia>94000</DGia>
+            <ThTien>2444000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPO-002</MHHDVu>
+            <THHDVu>Áo polo nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>14</SLuong>
+            <DGia>151000</DGia>
+            <ThTien>2114000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPO-003</MHHDVu>
+            <THHDVu>Áo polo nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>8</SLuong>
+            <DGia>213000</DGia>
+            <ThTien>1704000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPO-004</MHHDVu>
+            <THHDVu>Áo polo nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>254000</DGia>
+            <ThTien>254000</ThTien>
+          </HHDVu>
+        </DSHHDVu>
+      </NDHDon>
+    </DLHDon>
+  </HDon>
+  <HDon>
+    <DLHDon>
+      <TTChung>
+        <SHDon>0000025</SHDon>
+        <NLap>2026-10-27</NLap>
+      </TTChung>
+      <NDHDon>
+        <NBan>
+          <Ten>Xuong may Demo A</Ten>
+          <MST>0000000001</MST>
+        </NBan>
+        <DSHHDVu>
+          <HHDVu>
+            <MHHDVu>WTT-001</MHHDVu>
+            <THHDVu>Áo thun nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>80000</DGia>
+            <ThTien>400000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WTT-002</MHHDVu>
+            <THHDVu>Áo thun nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>73</SLuong>
+            <DGia>91000</DGia>
+            <ThTien>6643000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WTT-003</MHHDVu>
+            <THHDVu>Áo thun nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>2</SLuong>
+            <DGia>103000</DGia>
+            <ThTien>206000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WTT-004</MHHDVu>
+            <THHDVu>Áo thun nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>38</SLuong>
+            <DGia>151000</DGia>
+            <ThTien>5738000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WDR-001</MHHDVu>
+            <THHDVu>Đầm nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>9</SLuong>
+            <DGia>74000</DGia>
+            <ThTien>666000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WDR-002</MHHDVu>
+            <THHDVu>Đầm nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>27</SLuong>
+            <DGia>160000</DGia>
+            <ThTien>4320000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WDR-003</MHHDVu>
+            <THHDVu>Đầm nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>64</SLuong>
+            <DGia>243000</DGia>
+            <ThTien>15552000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WDR-004</MHHDVu>
+            <THHDVu>Đầm nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>11</SLuong>
+            <DGia>455000</DGia>
+            <ThTien>5005000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WJE-001</MHHDVu>
+            <THHDVu>Quần jean nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>166000</DGia>
+            <ThTien>830000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WJE-002</MHHDVu>
+            <THHDVu>Quần jean nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>10</SLuong>
+            <DGia>249000</DGia>
+            <ThTien>2490000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WJE-003</MHHDVu>
+            <THHDVu>Quần jean nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>414000</DGia>
+            <ThTien>414000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WJE-004</MHHDVu>
+            <THHDVu>Quần jean nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>8</SLuong>
+            <DGia>642000</DGia>
+            <ThTien>5136000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSK-001</MHHDVu>
+            <THHDVu>Chân váy mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>63000</DGia>
+            <ThTien>315000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSK-002</MHHDVu>
+            <THHDVu>Chân váy mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>43</SLuong>
+            <DGia>97000</DGia>
+            <ThTien>4171000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSK-003</MHHDVu>
+            <THHDVu>Chân váy mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>2</SLuong>
+            <DGia>143000</DGia>
+            <ThTien>286000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSK-004</MHHDVu>
+            <THHDVu>Chân váy mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>180000</DGia>
+            <ThTien>180000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WHO-001</MHHDVu>
+            <THHDVu>Áo hoodie nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>7</SLuong>
+            <DGia>83000</DGia>
+            <ThTien>581000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WHO-002</MHHDVu>
+            <THHDVu>Áo hoodie nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>116000</DGia>
+            <ThTien>580000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WHO-003</MHHDVu>
+            <THHDVu>Áo hoodie nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>11</SLuong>
+            <DGia>149000</DGia>
+            <ThTien>1639000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WHO-004</MHHDVu>
+            <THHDVu>Áo hoodie nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>203000</DGia>
+            <ThTien>1015000</ThTien>
+          </HHDVu>
+        </DSHHDVu>
+      </NDHDon>
+    </DLHDon>
+  </HDon>
+  <HDon>
+    <DLHDon>
+      <TTChung>
+        <SHDon>0000026</SHDon>
+        <NLap>2026-10-27</NLap>
+      </TTChung>
+      <NDHDon>
+        <NBan>
+          <Ten>Xuong may Demo B</Ten>
+          <MST>0000000002</MST>
+        </NBan>
+        <DSHHDVu>
+          <HHDVu>
+            <MHHDVu>WSW-001</MHHDVu>
+            <THHDVu>Áo len nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>8</SLuong>
+            <DGia>98000</DGia>
+            <ThTien>784000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSW-001</MHHDVu>
+            <THHDVu>Áo len nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>8</SLuong>
+            <DGia>98000</DGia>
+            <ThTien>784000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSW-002</MHHDVu>
+            <THHDVu>Áo len nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>7</SLuong>
+            <DGia>157000</DGia>
+            <ThTien>1099000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSW-003</MHHDVu>
+            <THHDVu>Áo len nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>200000</DGia>
+            <ThTien>200000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSW-004</MHHDVu>
+            <THHDVu>Áo len nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>6</SLuong>
+            <DGia>312000</DGia>
+            <ThTien>1872000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSH-001</MHHDVu>
+            <THHDVu>Quần short nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>10</SLuong>
+            <DGia>70000</DGia>
+            <ThTien>700000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSH-002</MHHDVu>
+            <THHDVu>Quần short nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>86000</DGia>
+            <ThTien>86000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSH-003</MHHDVu>
+            <THHDVu>Quần short nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>10</SLuong>
+            <DGia>147000</DGia>
+            <ThTien>1470000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WSH-004</MHHDVu>
+            <THHDVu>Quần short nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>7</SLuong>
+            <DGia>207000</DGia>
+            <ThTien>1449000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WPA-001</MHHDVu>
+            <THHDVu>Quần dài nữ mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>4</SLuong>
+            <DGia>102000</DGia>
+            <ThTien>408000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WPA-002</MHHDVu>
+            <THHDVu>Quần dài nữ mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>19</SLuong>
+            <DGia>131000</DGia>
+            <ThTien>2489000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WPA-003</MHHDVu>
+            <THHDVu>Quần dài nữ mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>2</SLuong>
+            <DGia>165000</DGia>
+            <ThTien>330000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>WPA-004</MHHDVu>
+            <THHDVu>Quần dài nữ mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>6</SLuong>
+            <DGia>267000</DGia>
+            <ThTien>1602000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MTT-001</MHHDVu>
+            <THHDVu>Áo thun nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>39</SLuong>
+            <DGia>76000</DGia>
+            <ThTien>2964000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MTT-002</MHHDVu>
+            <THHDVu>Áo thun nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>9</SLuong>
+            <DGia>104000</DGia>
+            <ThTien>936000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MTT-003</MHHDVu>
+            <THHDVu>Áo thun nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>7</SLuong>
+            <DGia>106000</DGia>
+            <ThTien>742000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MTT-004</MHHDVu>
+            <THHDVu>Áo thun nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>7</SLuong>
+            <DGia>133000</DGia>
+            <ThTien>931000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MJE-001</MHHDVu>
+            <THHDVu>Quần jean nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>169000</DGia>
+            <ThTien>169000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MJE-002</MHHDVu>
+            <THHDVu>Quần jean nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>12</SLuong>
+            <DGia>266000</DGia>
+            <ThTien>3192000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MJE-003</MHHDVu>
+            <THHDVu>Quần jean nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>7</SLuong>
+            <DGia>345000</DGia>
+            <ThTien>2415000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MJE-004</MHHDVu>
+            <THHDVu>Quần jean nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>7</SLuong>
+            <DGia>675000</DGia>
+            <ThTien>4725000</ThTien>
+          </HHDVu>
+        </DSHHDVu>
+      </NDHDon>
+    </DLHDon>
+  </HDon>
+  <HDon>
+    <DLHDon>
+      <TTChung>
+        <SHDon>0000027</SHDon>
+        <NLap>2026-10-27</NLap>
+      </TTChung>
+      <NDHDon>
+        <NBan>
+          <Ten>Xuong may Demo C</Ten>
+          <MST>0000000003</MST>
+        </NBan>
+        <DSHHDVu>
+          <HHDVu>
+            <MHHDVu>MPA-001</MHHDVu>
+            <THHDVu>Quần dài nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>88</SLuong>
+            <DGia>108000</DGia>
+            <ThTien>9504000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPA-002</MHHDVu>
+            <THHDVu>Quần dài nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>11</SLuong>
+            <DGia>163000</DGia>
+            <ThTien>1793000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPA-003</MHHDVu>
+            <THHDVu>Quần dài nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>180000</DGia>
+            <ThTien>900000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPA-004</MHHDVu>
+            <THHDVu>Quần dài nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>8</SLuong>
+            <DGia>290000</DGia>
+            <ThTien>2320000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSH-001</MHHDVu>
+            <THHDVu>Quần short nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>101000</DGia>
+            <ThTien>101000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSH-002</MHHDVu>
+            <THHDVu>Quần short nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>8</SLuong>
+            <DGia>154000</DGia>
+            <ThTien>1232000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSH-003</MHHDVu>
+            <THHDVu>Quần short nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>189000</DGia>
+            <ThTien>945000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSH-004</MHHDVu>
+            <THHDVu>Quần short nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>7</SLuong>
+            <DGia>228000</DGia>
+            <ThTien>1596000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MHO-001</MHHDVu>
+            <THHDVu>Áo hoodie nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>31</SLuong>
+            <DGia>128000</DGia>
+            <ThTien>3968000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MHO-002</MHHDVu>
+            <THHDVu>Áo hoodie nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>4</SLuong>
+            <DGia>192000</DGia>
+            <ThTien>768000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MHO-003</MHHDVu>
+            <THHDVu>Áo hoodie nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>42</SLuong>
+            <DGia>212000</DGia>
+            <ThTien>8904000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MHO-004</MHHDVu>
+            <THHDVu>Áo hoodie nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>12</SLuong>
+            <DGia>253000</DGia>
+            <ThTien>3036000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSW-001</MHHDVu>
+            <THHDVu>Áo len nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>60</SLuong>
+            <DGia>115000</DGia>
+            <ThTien>6900000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSW-002</MHHDVu>
+            <THHDVu>Áo len nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>5</SLuong>
+            <DGia>186000</DGia>
+            <ThTien>930000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSW-003</MHHDVu>
+            <THHDVu>Áo len nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>3</SLuong>
+            <DGia>261000</DGia>
+            <ThTien>783000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MSW-004</MHHDVu>
+            <THHDVu>Áo len nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>1</SLuong>
+            <DGia>373000</DGia>
+            <ThTien>373000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPO-001</MHHDVu>
+            <THHDVu>Áo polo nam mẫu 1</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>12</SLuong>
+            <DGia>92000</DGia>
+            <ThTien>1104000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPO-002</MHHDVu>
+            <THHDVu>Áo polo nam mẫu 2</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>37</SLuong>
+            <DGia>150000</DGia>
+            <ThTien>5550000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPO-003</MHHDVu>
+            <THHDVu>Áo polo nam mẫu 3</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>7</SLuong>
+            <DGia>212000</DGia>
+            <ThTien>1484000</ThTien>
+          </HHDVu>
+          <HHDVu>
+            <MHHDVu>MPO-004</MHHDVu>
+            <THHDVu>Áo polo nam mẫu 4</THHDVu>
+            <DVTinh>Cái</DVTinh>
+            <SLuong>3</SLuong>
+            <DGia>257000</DGia>
+            <ThTien>771000</ThTien>
+          </HHDVu>
+        </DSHHDVu>
+      </NDHDon>
+    </DLHDon>
+  </HDon>
+</DSHDon>

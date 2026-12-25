@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>ETL bán lẻ đa kênh</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<svg hidden>
+  <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4m-5 5 5-5 5 5M4 15v5h16v-5"/></symbol>
+  <symbol id="i-api" viewBox="0 0 24 24"><path d="M9 3v5m6-5v5M6 8h12v3a6 6 0 0 1-12 0V8Zm6 9v4"/></symbol>
+  <symbol id="i-extract" viewBox="0 0 24 24"><path d="M14 3H6v18h5M14 3l4 4v3M14 3v4h4M8 11h4"/><circle cx="16" cy="16" r="3.5"/><path d="m18.6 18.6 2.9 2.9"/></symbol>
+  <symbol id="i-transform" viewBox="0 0 24 24"><path d="M3 4h18l-7 9v7l-4-2v-5L3 4Z"/></symbol>
+  <symbol id="i-load" viewBox="0 0 24 24"><path d="M12 3v11m-4-4 4 4 4-4M4 14v6h16v-6"/></symbol>
+  <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="2.8"/><path d="M4 5.5v13c0 1.5 3.6 2.8 8 2.8s8-1.3 8-2.8v-13M4 12c0 1.5 3.6 2.8 8 2.8s8-1.3 8-2.8"/></symbol>
+  <symbol id="i-bi" viewBox="0 0 24 24"><path d="M4 20h17M7 16v-5m5 5V5m5 11V9"/></symbol>
+</svg>
+
+<header>
+  <h1>ETL bán lẻ đa kênh</h1>
+  <button data-open="log">Nhật ký</button>
+  <button class="danger" id="reset">Xóa dữ liệu</button>
+</header>
+
+<main>
+  <nav class="flow" aria-label="Sơ đồ luồng dữ liệu">
+    <div class="ingest">
+      <button class="node" data-open="upload"><svg><use href="#i-upload"/></svg><strong>Tải file</strong></button>
+      <button class="node" data-open="api"><svg><use href="#i-api"/></svg><strong>Kết nối API</strong><small id="live"></small></button>
+    </div>
+    <div class="link merge" data-link="0">
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none"><path data-via="file" d="M0 22C60 22 40 50 100 50"/><path data-via="api" d="M0 78C60 78 40 50 100 50"/></svg><span></span></div>
+    <div class="pipeline">
+      <p>Pipeline</p>
+      <button class="node" data-open="extract"><svg><use href="#i-extract"/></svg><strong>Extract</strong></button>
+      <div class="link" data-link="1"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 50H100"/></svg><span></span></div>
+      <button class="node" data-open="transform"><svg><use href="#i-transform"/></svg><strong>Transform</strong></button>
+      <div class="link" data-link="2"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 50H100"/></svg><span></span></div>
+      <button class="node" data-open="load"><svg><use href="#i-load"/></svg><strong>Load</strong></button>
+    </div>
+    <div class="link" data-link="3"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 50H100"/></svg><span></span></div>
+    <button class="node" data-open="warehouse"><svg><use href="#i-db"/></svg><strong>MySQL</strong></button>
+    <div class="link" data-link="4"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 50H100"/></svg><span></span></div>
+    <button class="node" data-open="bi"><svg><use href="#i-bi"/></svg><strong>Metabase</strong></button>
+  </nav>
+  <p class="caption" id="caption" role="status"></p>
+  <div class="stats" id="stats"></div>
+</main>
+
+<dialog id="dialog" aria-labelledby="dialogTitle">
+  <div class="dialog-head"><h2 id="dialogTitle"></h2><button id="close" aria-label="Đóng">✕</button></div>
+  <div id="dialogBody"></div>
+</dialog>
+<script src="/static/app.js"></script>
+</body>
+</html>
