@@ -292,7 +292,10 @@ function browser(names, labels, action, slot = openName) {
   api(`/api/tables/${current}`).then(rows => box.replaceChildren(rows.length ? tableOf(Object.keys(rows[0]), rows.map(Object.values)) : empty()), error => box.replaceChildren(failure(error)));
   return [el("div", { className: "bar" }, choices(names.map((n, i) => [n, labels[i]]), current, key => { view.tab[slot] = key; draw(); })), box, el("div", { style: "margin-top:14px" }, action)];
 }
-const external = (text, port, path = "") => el("a", { className: "button primary", href: `http://${location.hostname}:${port}${path}`, target: "_blank", rel: "noopener", textContent: text });
+// GitHub Codespaces cấp cho mỗi cổng một tên miền riêng dạng ten-8000.app.github.dev
+const portUrl = port => location.hostname.endsWith(".app.github.dev")
+  ? `https://${location.hostname.replace(/-\d+\.app\.github\.dev$/, `-${port}.app.github.dev`)}` : `http://${location.hostname}:${port}`;
+const external = (text, port, path = "") => el("a", { className: "button primary", href: `${portUrl(port)}${path}`, target: "_blank", rel: "noopener", textContent: text });
 
 // ---------- Popup: kho dữ liệu ----------
 // Bảng fact ở hai bên, dimension ở giữa, để đường nối chỉ đi giữa hai cột cạnh nhau
