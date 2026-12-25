@@ -129,6 +129,16 @@ docs/SCHEMA.md     sơ đồ và từ điển dữ liệu
 data/              dữ liệu nguồn
 ```
 
+## Chạy trên GitHub Codespaces
+
+Không cần cài gì trên máy. Trên trang repo, bấm **Code**, chọn tab **Codespaces**, bấm **Create codespace on main**. Lần đầu mất vài phút để tải image. Hệ thống tự tạo `.env` với mật khẩu ngẫu nhiên và tự bật; mở các trang trong tab **PORTS**.
+
+- Tắt: vào https://github.com/codespaces, bấm **...** cạnh codespace, chọn **Stop codespace**. Dữ liệu vẫn còn.
+- Bật lại: mở codespace đó, các service tự chạy lại. Nếu chưa chạy: `bash .devcontainer/bat.sh`.
+- Xong hẳn: chọn **Delete** để không tốn dung lượng lưu trữ. Dữ liệu đã nạp sẽ mất.
+
+Để cổng ở chế độ Private vì trang ETL không có đăng nhập.
+
 ## Đưa lên máy chủ
 
 Cài Docker, clone repo, làm như mục Chạy. Mặc định các cổng chỉ mở cho chính máy đó. Muốn máy khác vào được thì đặt `BIND_ADDR=0.0.0.0` và mật khẩu mạnh; Trang ETL không có đăng nhập, ai vào được cũng nạp hoặc xóa được dữ liệu. Trang này cùng Adminer, MySQL và Metabase không nên để mở ra Internet lâu hơn buổi báo cáo.
