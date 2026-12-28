@@ -116,13 +116,37 @@ SELECT month_key, channel, revenue, ads_cost, ROUND(revenue / ads_cost, 2) AS ro
 FROM v_pnl_monthly
 WHERE ads_cost > 0;
 
--- So giá trung bình của shop với đối thủ, theo nhóm hàng
+-- So giá niêm yết của shop với đối thủ theo nhóm hàng: cùng dùng trung vị, chỉ lấy đợt thu thập mới nhất
 CREATE OR REPLACE VIEW v_price_comparison AS
-SELECT c.group_code, p.shop_avg_price, c.competitor, c.median_sale_price AS competitor_price,
-       ROUND(100 * (p.shop_avg_price / c.median_sale_price - 1), 1) AS shop_vs_competitor_pct
-FROM fact_competitor_price c
-JOIN (SELECT group_code, AVG(list_price) AS shop_avg_price FROM dim_product GROUP BY group_code) p
-  ON p.group_code = c.group_code;
+WITH shop AS (
+  SELECT group_code, AVG(list_price) AS shop_median_price
+  FROM (SELECT group_code, list_price,
+          ROW_NUMBER() OVER (PARTITION BY group_code ORDER BY list_price) AS rn,
+          COUNT(*) OVER (PARTITION BY group_code) AS n
+        FROM dim_product) t
+  WHERE rn IN (FLOOR((n + 1) / 2), FLOOR((n + 2) / 2))
+  GROUP BY group_code
+), latest AS (
+  SELECT competitor, group_code, collected_date, median_list_price,
+         ROW_NUMBER() OVER (PARTITION BY competitor, group_code ORDER BY collected_date DESC) AS rn
+  FROM fact_competitor_price
+)
+SELECT l.group_code, s.shop_median_price, l.competitor, l.median_list_price AS competitor_price, l.collected_date,
+       ROUND(100 * (s.shop_median_price / l.median_list_price - 1), 1) AS shop_vs_competitor_pct
+FROM latest l
+JOIN shop s ON s.group_code = l.group_code
+WHERE l.rn = 1;
+
+-- Doanh thu, hoa hồng theo KOL và đại lý
+CREATE OR REPLACE VIEW v_partner_sales AS
+SELECT v.month_key, v.channel, v.partner_id, p.partner_type, p.partner_name,
+       COUNT(DISTINCT IF(v.status = 'COMPLETED', v.order_id, NULL)) AS completed_orders,
+       SUM(v.revenue) AS revenue, SUM(v.commission) AS commission,
+       SUM(v.revenue - v.cogs - v.platform_fee - v.commission) AS gross_profit
+FROM v_order_lines v
+LEFT JOIN dim_partner p ON p.partner_id = v.partner_id
+WHERE v.partner_id IS NOT NULL
+GROUP BY v.month_key, v.channel, v.partner_id, p.partner_type, p.partner_name;
 
 -- Lỗi dữ liệu của lần nạp thành công gần nhất cho mỗi file (chạy lại không bị đếm đôi).
 -- Nhận diện file bằng hash vì file các tháng có thể trùng tên khi chép vào inbox.

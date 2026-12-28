@@ -22,10 +22,66 @@ LABELS = {
 }
 # Các bảng và view được phép xem trên trang Kho dữ liệu
 TABLES = ("fact_orders", "fact_cogs", "fact_ads", "fact_fixed_cost", "fact_competitor_price", "dim_product", "dim_channel", "dim_date",
-          "etl_runs", "etl_errors")
-VIEWS = ("v_pnl_channel", "v_pnl_monthly", "v_sales_daily", "v_product_sales", "v_ads_performance", "v_price_comparison", "v_data_quality")
+          "dim_partner", "etl_runs", "etl_errors")
+VIEWS = ("v_pnl_channel", "v_pnl_monthly", "v_sales_daily", "v_product_sales", "v_ads_performance", "v_price_comparison", "v_partner_sales", "v_data_quality")
 # Hai bảng cùng cột để đối chiếu nhưng không có khóa ngoại, vì giá trị lặp lại ở cả hai phía
-SOFT_LINKS = [("fact_competitor_price", "group_code", "dim_product", "group_code"), ("fact_fixed_cost", "month_key", "dim_date", "month_key")]
+SOFT_LINKS = [("fact_competitor_price", "group_code", "dim_product", "group_code"), ("fact_fixed_cost", "month_key", "dim_date", "month_key"),
+              ("fact_orders", "partner_id", "dim_partner", "partner_id")]
+# Câu hỏi kinh doanh (Bảng 3.1 của báo cáo): chỉ chạy đúng các câu SQL viết sẵn ở đây, không nhận SQL từ trình duyệt.
+# Mỗi câu: (câu hỏi, view dùng, cột làm nhãn biểu đồ, cột làm giá trị biểu đồ, SQL)
+QUESTIONS = [
+    ("Doanh thu từng kênh thay đổi thế nào theo tháng?", "v_pnl_monthly", "Tháng", "Tổng", """
+SELECT month_key AS `Tháng`,
+       SUM(IF(channel = 'TikTok Shop', revenue, 0)) AS `TikTok Shop`,
+       SUM(IF(channel = 'Shopee', revenue, 0))      AS `Shopee`,
+       SUM(IF(channel = 'Cua hang', revenue, 0))    AS `Cửa hàng`,
+       SUM(IF(channel = 'Affiliate', revenue, 0))   AS `Affiliate`,
+       SUM(IF(channel = 'B2B', revenue, 0))         AS `B2B`,
+       SUM(revenue)                                 AS `Tổng`
+FROM v_pnl_monthly
+GROUP BY month_key
+ORDER BY month_key"""),
+    ("Kênh nào mang lại lợi nhuận gộp cao nhất?", "v_pnl_channel", "Kênh", "Lợi nhuận gộp", """
+SELECT channel AS `Kênh`, revenue AS `Doanh thu`, ROUND(gross_profit) AS `Lợi nhuận gộp`,
+       ROUND(100 * gross_profit / NULLIF(revenue, 0), 1) AS `Biên gộp (%)`
+FROM v_pnl_channel
+ORDER BY gross_profit DESC"""),
+    ("Sau quảng cáo và chi phí cố định, kênh nào còn lãi?", "v_pnl_channel", "Kênh", "Lãi", """
+SELECT channel AS `Kênh`, ROUND(gross_profit) AS `Lợi nhuận gộp`, ads_cost AS `Quảng cáo`,
+       fixed_cost AS `Chi phí cố định`, ROUND(net_profit) AS `Lãi`, net_margin_pct AS `Tỷ suất lãi (%)`
+FROM v_pnl_channel
+ORDER BY net_profit DESC"""),
+    ("Mười sản phẩm nào bán chạy nhất?", "v_product_sales", "Sản phẩm", "Số lượng bán", """
+SELECT product_name AS `Sản phẩm`, category AS `Danh mục`, qty_sold AS `Số lượng bán`, revenue AS `Doanh thu`
+FROM v_product_sales
+ORDER BY qty_sold DESC, revenue DESC
+LIMIT 10"""),
+    ("Mỗi đồng quảng cáo trên từng sàn đi kèm bao nhiêu doanh thu?", "v_ads_performance", "Kênh", "ROAS", """
+SELECT channel AS `Kênh`, SUM(revenue) AS `Doanh thu`, SUM(ads_cost) AS `Quảng cáo`,
+       ROUND(SUM(revenue) / SUM(ads_cost), 2) AS `ROAS`
+FROM v_ads_performance
+GROUP BY channel
+ORDER BY `ROAS` DESC"""),
+    ("KOL và đại lý nào đóng góp nhiều doanh thu?", "v_partner_sales", "Đối tác", "Doanh thu", """
+SELECT partner_id AS `Mã`, COALESCE(partner_name, partner_id) AS `Đối tác`, partner_type AS `Loại`,
+       SUM(revenue) AS `Doanh thu`, SUM(commission) AS `Hoa hồng`
+FROM v_partner_sales
+GROUP BY partner_id, partner_name, partner_type
+ORDER BY `Doanh thu` DESC
+LIMIT 10"""),
+    ("Giá niêm yết của shop cao hay thấp hơn đối thủ?", "v_price_comparison", "Nhóm hàng", "Chênh lệch (%)", """
+SELECT CONCAT(group_code, ' / ', competitor) AS `Nhóm hàng`, ROUND(shop_median_price) AS `Giá shop`,
+       competitor_price AS `Giá đối thủ`, shop_vs_competitor_pct AS `Chênh lệch (%)`
+FROM v_price_comparison
+ORDER BY shop_vs_competitor_pct DESC
+LIMIT 12"""),
+    ("Dữ liệu nạp vào có những lỗi gì?", "v_data_quality", "Loại lỗi", "Số lỗi", """
+SELECT error_type AS `Loại lỗi`, action AS `Cách xử lý`, COUNT(*) AS `Số lỗi`
+FROM v_data_quality
+GROUP BY error_type, action
+ORDER BY `Số lỗi` DESC"""),
+]
+ORDER_FILES = "tiktok|shopee|pos_log|affiliate|b2b"
 # Lần nạp thành công gần nhất của mỗi file giao dịch, để chạy lại không bị cộng đôi
 LAST_RUNS = """SELECT MAX(run_id) FROM etl_runs WHERE status = 'SUCCESS'
                AND source_file NOT LIKE '%san\\_pham\\_goc%' AND source_file NOT LIKE '%gia\\_doi\\_thu%' GROUP BY file_hash"""
@@ -174,6 +230,36 @@ def create_app(data_dir):
             for name, table in tables.items():
                 table["rows"] = load.count(cur, name)
             return {"tables": tables, "links": links + soft}
+        return query(work)
+
+    @app.get("/api/questions")
+    def questions():
+        return jsonify([{"id": i, "question": q, "view": v} for i, (q, v, *_rest) in enumerate(QUESTIONS)])
+
+    @app.get("/api/questions/<int:qid>")
+    def answer(qid):
+        if not 0 <= qid < len(QUESTIONS):
+            raise BadInput("Không có câu hỏi này")
+        question, view_name, label, value, sql = QUESTIONS[qid]
+        return query(lambda cur: {"question": question, "view": view_name, "label": label, "value": value,
+                                  "sql": sql.strip(), "rows": _rows(cur, sql)})
+
+    @app.get("/api/trace")
+    def trace():
+        """Truy một mã đơn về file nguồn: dòng nào vào kho, dòng nào bị sửa hoặc loại."""
+        order_id = (request.args.get("order_id") or "").strip()[:40]
+
+        def work(cur):
+            examples = _rows(cur, f"""SELECT error_type, MIN(record_id) AS record_id FROM v_data_quality
+                WHERE record_id IS NOT NULL AND error_type <> 'DONG_HONG' AND source_file REGEXP %s GROUP BY error_type""", (ORDER_FILES,))
+            if not order_id:
+                return {"examples": examples, "rows": [], "errors": []}
+            rows = _rows(cur, """SELECT channel, sku, order_datetime, status, quantity, unit_price, discount,
+                IF(status = 'COMPLETED', line_amount, 0) AS revenue, fee_total, commission, price_imputed, source_file
+                FROM fact_orders WHERE order_id = %s ORDER BY channel, sku""", (order_id,))
+            errors = _rows(cur, """SELECT source_file, error_type, action, sku, detail FROM v_data_quality
+                WHERE record_id = %s""", (order_id,))
+            return {"examples": examples, "rows": rows, "errors": errors}
         return query(work)
 
     @app.get("/api/recent/<int:item_id>")
