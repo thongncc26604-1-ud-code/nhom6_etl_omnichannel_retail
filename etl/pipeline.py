@@ -86,6 +86,7 @@ def process_file(conn, path, root, batch_id, key=None):
         rows = [{"source_file": name, **r} for r in result.rows] if source.has_source else result.rows
         with conn.cursor() as cur:
             before = load.count(cur, source.table)
+            load.load_partners(cur, result.partners)
             source.save(cur, rows)
             inserted = load.count(cur, source.table) - before
             load.finish_run(cur, run_id, len(raw), result)

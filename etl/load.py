@@ -112,6 +112,16 @@ def load_orders(cur, rows):
     upsert(cur, "fact_orders", rows, guard="new.status = 'SHIPPING' AND fact_orders.status <> 'SHIPPING'")
 
 
+def load_partners(cur, partners):
+    """Đối tác mới thì thêm, đã có thì cập nhật. File không ghi tên hay mã số thuế thì giữ giá trị đang có."""
+    for p in partners:
+        cur.execute(
+            "INSERT INTO dim_partner (partner_id, partner_type, partner_name, tax_code) "
+            "VALUES (%(partner_id)s, %(partner_type)s, COALESCE(%(partner_name)s, %(partner_id)s), %(tax_code)s) "
+            "ON DUPLICATE KEY UPDATE partner_type = %(partner_type)s, "
+            "partner_name = COALESCE(%(partner_name)s, partner_name), tax_code = COALESCE(%(tax_code)s, tax_code)", p)
+
+
 def load_dated(table):
     def load(cur, rows):
         ensure_dates(cur, {r["date_key"] for r in rows})

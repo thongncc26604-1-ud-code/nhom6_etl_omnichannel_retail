@@ -104,7 +104,8 @@ def _invoice_lines(path):
 
 def read_b2b(path):  # XML bán ra
     return [{**line, "order_id": inv.findtext(".//SHDon"), "order_datetime": inv.findtext(".//NLap"),
-             "status": inv.findtext(".//TThai"), "partner_id": inv.findtext(".//MKHang")}
+             "status": inv.findtext(".//TThai"), "partner_id": inv.findtext(".//MKHang"),
+             "partner_name": inv.findtext(".//NMua/Ten"), "tax_code": inv.findtext(".//NMua/MST")}
             for inv, line in _invoice_lines(path)]
 
 

@@ -21,6 +21,7 @@ DATE_FORMAT = {
     "TikTok Shop": "%d/%m/%Y %H:%M:%S", "Shopee": "%Y-%m-%d %H:%M", "Cua hang": "%Y-%m-%d %H:%M:%S",
     "Affiliate": "%Y-%m-%dT%H:%M:%S%z", "B2B": "%Y-%m-%d",
 }
+PARTNER_TYPE = {"Affiliate": "KOL", "B2B": "Dai ly"}
 FEE_FIELDS = ("fee_category", "fee_transaction", "fee_order", "fee_return_ship", "fee_total")
 
 Issue = namedtuple("Issue", "error_type action record_id sku detail")
@@ -39,6 +40,7 @@ class Reject(Exception):
 class Result:
     rows: list = field(default_factory=list)
     issues: list = field(default_factory=list)
+    partners: list = field(default_factory=list)  # KOL, đại lý có trong các đơn được nạp
     trace: list = field(default_factory=list)  # (dòng thô, dòng sạch hoặc None, các lỗi) cho từng dòng đọc được
 
     def count(self, action):
@@ -153,13 +155,33 @@ def transform_orders(raw_rows, channel, products):
         return {
             "channel": channel, "order_id": str(raw["order_id"]).strip(), "sku": sku, "order_datetime": order_datetime,
             "platform": raw.get("platform") or (channel if channel in ("TikTok Shop", "Shopee") else None),
-            "partner_id": raw.get("partner_id"), "quantity": quantity, "unit_price": unit_price,
+            "partner_id": _text(raw.get("partner_id")), "quantity": quantity, "unit_price": unit_price,
             "discount": parse_int(raw.get("discount"), "giảm giá") or 0,
             **{f: parse_int(raw.get(f), f) or 0 for f in FEE_FIELDS},
             "commission": parse_int(raw.get("commission"), "hoa hồng") or 0,
             "price_imputed": imputed, "status": status,
         }
-    return _process(raw_rows, ("order_id",), ("channel", "order_id", "sku"), convert)
+    result = _process(raw_rows, ("order_id",), ("channel", "order_id", "sku"), convert)
+    result.partners = _partners(result.trace, channel)
+    return result
+
+
+def _text(value):
+    return str(value or "").strip() or None
+
+
+def _partners(trace, channel):
+    """Mỗi đối tác một dòng, lấy từ các đơn hợp lệ. File không có tên (Affiliate) thì để trống."""
+    partners = {}
+    for raw, row, _ in trace:
+        if row and row["partner_id"] and channel in PARTNER_TYPE:
+            old = partners.get(row["partner_id"], {})
+            partners[row["partner_id"]] = {
+                "partner_id": row["partner_id"], "partner_type": PARTNER_TYPE[channel],
+                "partner_name": _text(raw.get("partner_name")) or old.get("partner_name"),
+                "tax_code": _text(raw.get("tax_code")) or old.get("tax_code"),
+            }
+    return list(partners.values())
 
 
 def transform_purchases(raw_rows, products):

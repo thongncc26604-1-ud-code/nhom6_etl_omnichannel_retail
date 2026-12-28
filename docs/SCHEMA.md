@@ -7,6 +7,7 @@ erDiagram
     dim_channel ||--o{ fact_orders : channel
     dim_product ||--o{ fact_orders : sku
     dim_date    ||--o{ fact_orders : date_key
+    dim_partner |o..o{ fact_orders : partner_id
     dim_product ||--o{ fact_cogs : sku
     dim_date    ||--o{ fact_cogs : date_key
     dim_channel ||--o{ fact_ads : channel
@@ -29,6 +30,12 @@ erDiagram
         varchar channel PK
         varchar channel_type
         varchar source_format
+    }
+    dim_partner {
+        varchar partner_id PK
+        varchar partner_type
+        varchar partner_name
+        varchar tax_code
     }
     dim_date {
         date date_key PK
@@ -109,6 +116,7 @@ erDiagram
 |---|---|---|
 | `dim_product` | Một mã hàng | 60 |
 | `dim_channel` | Một kênh bán | 5 |
+| `dim_partner` | Một KOL hoặc đại lý; ETL tự thêm và cập nhật từ file Affiliate, B2B | 20 |
 | `dim_date` | Một ngày, đủ mọi ngày của các tháng có dữ liệu | 91 |
 | `fact_orders` | Một mã hàng trong một đơn | 9.226 |
 | `fact_cogs` | Một mã hàng trong một phiếu nhập | 780 |
@@ -149,6 +157,7 @@ Giá vốn là bình quân cả kỳ, nên khi có thêm phiếu nhập thì lã
 | `v_periods` | Các năm, quý, tháng, ngày để chọn trong bộ lọc của dashboard |
 | `v_pnl_daily` | Lãi lỗ theo ngày, dùng cho bộ lọc thời gian của dashboard. Chi phí cố định của tháng chia đều cho các ngày |
 | `v_product_sales` | Top sản phẩm: `ORDER BY qty_sold DESC LIMIT 10` |
+| `v_partner_sales` | Doanh thu, hoa hồng theo KOL và đại lý |
 | `v_ads_performance` | Doanh thu trên mỗi đồng quảng cáo (ROAS) |
 | `v_price_comparison` | So giá shop với Canifa, Yody, Routine |
 | `v_data_quality` | Lỗi dữ liệu, không đếm đôi khi chạy lại |

@@ -107,6 +107,7 @@ Số trên dashboard đổi sau khoảng 10 giây. Muốn chạy tự động c�
 | `DU_LIEU_SAI` SKU, kênh hoặc trạng thái lạ, số không đọc được | Bỏ dòng, ghi log | 0 |
 
 - **Chạy lại không trùng:** upsert theo khóa kênh + mã đơn + SKU.
+- **Đối tác:** gặp KOL hoặc đại lý mới trong đơn thì tự thêm vào `dim_partner`; tên và mã số thuế đại lý lấy từ file B2B.
 - **Trạng thái đơn:** đơn đang giao được ghi đè khi có kết quả; file cũ không kéo đơn đã xong về "đang giao".
 - **File hỏng:** mỗi file là một transaction. File lỗi thì không ghi dòng nào, `etl_runs` ghi `FAILED`, các file khác vẫn nạp.
 

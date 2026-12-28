@@ -31,6 +31,7 @@ const RULES = {
     ["Trạng thái đơn", "Kết quả cuối thắng đang giao", "Đơn đang giao được cập nhật khi có kết quả. File cũ nạp sau không kéo đơn đã xong về đang giao.", "SHIPPING → COMPLETED: được\nCOMPLETED → SHIPPING: giữ COMPLETED"],
     ["Một file là một khối", "Ghi hết hoặc không ghi gì", "Lỗi giữa chừng thì hủy toàn bộ file đó, kho không bị dở dang.", "Lỗi ở dòng 300/500 → không ghi dòng nào"],
     ["Đúng danh mục", "Sản phẩm, kênh, ngày phải có trước", "Kho từ chối đơn có mã hàng hoặc kênh không tồn tại. Ngày mới được tự thêm vào bảng lịch.", "Khóa ngoại tới dim_product, dim_channel, dim_date"],
+    ["Đối tác mới", "Tự thêm vào danh mục", "Gặp KOL hoặc đại lý chưa có thì thêm vào dim_partner, đã có thì cập nhật tên và mã số thuế. File Affiliate chỉ có mã nên tạm dùng mã làm tên.", "DL09 lần đầu xuất hiện → thêm vào dim_partner"],
     ["Lần lượt từng file", "Không ghi chồng lên nhau", "Tải file và API có thể chạy cùng lúc, nên mỗi file phải xếp hàng chờ tới lượt.", "File và API cùng tới → nạp lần lượt"],
     ["Ghi nhật ký", "Mọi lần nạp, mọi lỗi", "Lưu số dòng đọc, nạp, sửa, loại và giá trị gốc của từng lỗi để kiểm tra lại.", "Bảng etl_runs và etl_errors"],
   ],
